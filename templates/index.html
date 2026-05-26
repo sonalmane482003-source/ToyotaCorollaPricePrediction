@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Toyota Corolla Price Prediction</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Toyota Corolla Price Prediction</h1>
+
+    <form action="/predict" method="POST">
+
+        <input type="number"
+        name="Age"
+        placeholder="Car Age"
+        required>
+
+        <input type="number"
+        name="KM"
+        placeholder="Kilometers Driven"
+        required>
+
+        <input type="number"
+        name="HP"
+        placeholder="Horse Power"
+        required>
+
+        <input type="number"
+        name="CC"
+        placeholder="CC"
+        required>
+
+        <input type="number"
+        name="Weight"
+        placeholder="Weight"
+        required>
+
+        <button type="submit">
+            Predict Price
+        </button>
+
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+
+</div>
+
+</body>
+</html>
